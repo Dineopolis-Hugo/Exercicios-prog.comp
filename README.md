@@ -1,2 +1,2 @@
-# Exerc-cios-prog.comp
+# Exercicios-prog.comp
 Repositório onde ficará algumas atividades de programação competitiva
